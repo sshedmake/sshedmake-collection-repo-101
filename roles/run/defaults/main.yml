@@ -1,0 +1,6 @@
+---
+# defaults file for sshedmake_namespace_101.myrhdh_101.run
+
+# Variable that will be displayed in debug output
+# This demonstrates proper role variable naming with the 'run_' prefix
+run_my_variable: "default_value"
